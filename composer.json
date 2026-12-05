@@ -1,6 +1,6 @@
 {
   "name": "wexample/symfony-shop-ds",
-  "version": "4.0.20",
+  "version": "4.0.21",
   "type": "library",
   "license": "MIT",
   "description": "The interface of symfony-shop: a shop, its cart, the purchase tunnel, the buyer's orders and their administration",
@@ -27,7 +27,7 @@
     "wexample/symfony-loader": ">=30.0.0",
     "wexample/symfony-design-system": ">=54.0.0",
     "wexample/symfony-api": ">=23.0.0",
-    "wexample/symfony-forms": ">=19.0.0",
+    "wexample/symfony-forms": ">=20.0.0",
     "wexample/symfony-money": ">=9.0.0",
     "wexample/symfony-geo": ">=10.0.0",
     "wexample/symfony-tunnels": ">=11.0.5",
