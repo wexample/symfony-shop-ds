@@ -29,7 +29,7 @@
                 {%- endset -%}
                 {{ component(render_pass, '@WexampleSymfonyDesignSystemBundle/components/button-target', {
                     icon: null,
-                    label: '',
+                    label: words.title ~ '',
                     html: card,
                     options: { href: path('shop_product', { slug: product.slug }), target: 'modal', link: true, class: 'block block--padded block--link' },
                 }) }}
