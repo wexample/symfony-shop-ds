@@ -1,6 +1,6 @@
 # symfony-shop-ds
 
-Version: 4.0.42
+Version: 4.0.43
 
 The interface of symfony-shop: a shop, its cart, the purchase tunnel, the buyer's orders and their administration
 
