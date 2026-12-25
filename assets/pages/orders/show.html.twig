@@ -18,11 +18,12 @@
     {%- set common = 'WexampleSymfonyShopDsBundle.common.cart::' -%}
     {%- set tones = { paid: 'success', fulfilled: 'success', waiting_payment: 'info', awaiting_validation: 'warning', canceled: 'neutral' } -%}
     <section class="block block--padded">
+        {#- An address is what the buyer typed: each of its lines is escaped, the breaks between them alone are markup. -#}
         {{ properties([
             { key: '@page::field.status' | trans, value: marker(tones[order.status.value], (common ~ 'status.' ~ order.status.value) | trans, { compact: true }), html: true },
             { key: '@page::field.date' | trans, value: date_display(order.datePaid ?? order.dateUpdated, 'date_time_short'), html: true },
-            { key: '@page::field.billing' | trans, value: order.billingAddress ? order.billingAddress.toLines|join('<br>') : '—', html: true },
-            { key: '@page::field.shipping' | trans, value: order.shippingAddress ? order.shippingAddress.toLines|join('<br>') : '—', html: true },
+            { key: '@page::field.billing' | trans, value: order.billingAddress ? order.billingAddress.toLines|map(line => line|e)|join('<br>') : '—', html: true },
+            { key: '@page::field.shipping' | trans, value: order.shippingAddress ? order.shippingAddress.toLines|map(line => line|e)|join('<br>') : '—', html: true },
         ], { columns: true }) }}
     </section>
 
