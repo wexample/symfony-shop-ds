@@ -1,6 +1,6 @@
 # symfony-shop-ds
 
-Version: 5.0.0
+Version: 5.0.1
 
 The interface of symfony-shop: a shop, its cart, the purchase tunnel, the buyer's orders and their administration
 
